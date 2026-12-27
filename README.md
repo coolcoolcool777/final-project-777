@@ -6,7 +6,7 @@ Team
 Student	Role	Work
 Student Diyana	Algorithm Developer	Matrix addition and multiplication,tests
 Student Kamila	Algorithm Developer	Gaussian elimination,inverse,tests
-Student Aidana	Algorithm Developer & Integration Lead	Determinant, menu, tests
+Student Aidana	Algorithm Developer & Integration Lead	,Determinant, menu, tests
 The Four Algorithms
 
 1. Addition and multiplication
